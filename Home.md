@@ -1,1 +1,0 @@
-# Geoguessr Cheat Sheet
