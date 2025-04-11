@@ -1,5 +1,3 @@
-# Geoguessr Cheat Sheet - Language
-
 ## Alphabet
 
 ### Summary
